@@ -1,0 +1,8 @@
+{
+  "appId": "com.pulilenews.app",
+  "appName": "PuliLeNews",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

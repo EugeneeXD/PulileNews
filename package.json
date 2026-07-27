@@ -1,0 +1,10 @@
+{
+  "name": "pulilenews",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix vite-project",
+    "build": "npm run build --prefix vite-project",
+    "preview": "npm run preview --prefix vite-project",
+    "lint": "npm run lint --prefix vite-project"
+  }
+}
